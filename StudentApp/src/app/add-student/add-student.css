@@ -1,0 +1,89 @@
+h2 {
+  color: #4ebcdd;
+  margin-bottom: 20px;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+/* Form Card */
+form {
+  width: 450px;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(123, 44, 191, 0.15);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+label {
+  margin-top: 12px;
+  font-weight: 600;
+  color:  #4ebcdd;
+}
+
+/* Inputs & Selects */
+input,
+select {
+  margin-top: 4px;
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #c9b6e6;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #4ebcdd;
+}
+
+/* Radio Buttons */
+.radio-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 5px;
+}
+
+.radio-group label {
+  font-weight: normal;
+   color: #4ebcdd;
+}
+
+/* Dynamic Messages */
+.msg {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #4ebcdd;
+}
+
+/* Error Messages */
+.error small {
+  color: red;
+  font-size: 12px;
+}
+
+/* Button */
+button {
+  margin-top: 20px;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  background-color: #4ebcdd; 
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #4ebcdd;
+}
+
+button:disabled {
+  background-color: #c9e0e8;
+  cursor: not-allowed;
+}
